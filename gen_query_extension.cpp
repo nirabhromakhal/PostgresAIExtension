@@ -4,7 +4,7 @@
 
 using namespace std;
 
-const string OPENAI_API_KEY = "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";
+const string OPENAI_API_KEY = "secret";
 
 string get_ai_output(string prompt) {
     auto client1 = ai::openai::create_client(OPENAI_API_KEY);
